@@ -1,0 +1,333 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamy - Inteligência Absoluta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6B21A8',
+                        secondary: '#F59E0B',
+                        dark: '#1F2937',
+                        light: '#F9FAFB'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:scale-105 hover:shadow-xl;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark font-sans scroll-smooth">
+    <!-- Cabeçalho -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center mb-4 md:mb-0">
+                <h1 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-primary text-shadow">Dreamy</h1>
+                <span class="ml-2 text-sm text-gray-600">Inteligência Absoluta</span>
+            </div>
+            <nav class="flex flex-wrap justify-center gap-6">
+                <a href="#inicio" class="font-medium hover:text-primary transition-colors">Início</a>
+                <a href="#servicos" class="font-medium hover:text-primary transition-colors">Serviços</a>
+                <a href="#mentora" class="font-medium hover:text-primary transition-colors">Mentora</a>
+                <a href="#licitacoes" class="font-medium hover:text-primary transition-colors">Licitações</a>
+                <a href="#contato" class="font-medium hover:text-primary transition-colors">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Início -->
+    <section id="inicio" class="min-h-[90vh] flex items-center bg-gradient-to-br from-purple-50 to-orange-50">
+        <div class="container mx-auto px-4 py-16 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-[clamp(2rem,5vw,3.5rem)] font-extrabold text-dark leading-tight text-shadow mb-6">
+                    Tecnologia e Inteligência <span class="text-primary">para o seu Futuro</span>
+                </h2>
+                <p class="text-lg md:text-xl text-gray-700 mb-8">
+                    Soluções completas em segurança, automação, criação e estratégia. Transformamos ideias em realidade com inteligência absoluta.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#servicos" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-semibold shadow-lg transition-all">
+                        Conheça Nossos Serviços
+                    </a>
+                    <a href="#contato" class="border-2 border-primary text-primary hover:bg-primary/5 px-8 py-3 rounded-lg font-semibold transition-all">
+                        Fale Conosco
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative">
+                <img src="imagens/dreamy-capa-principal.png" alt="Dreamy Inteligência Absoluta" class="w-full h-auto rounded-2xl shadow-2xl">
+                <div class="absolute -bottom-4 -right-4 bg-secondary text-white p-3 rounded-full shadow-lg">
+                    <i class="fa fa-rocket text-2xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold text-dark mb-4">Nossas Soluções</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Tecnologia, segurança e estratégia em um só lugar. Tudo o que você precisa para crescer e proteger o que é seu.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Serviço 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-seguranca-familiar.png" alt="Segurança Familiar e Patrimonial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Segurança Familiar e Patrimonial</h3>
+                        <p class="text-gray-600 mb-4">Monitoramento, proteção digital e física para sua família e seus bens. Tranquilidade 24h por dia.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-casa-inteligente.png" alt="Casa e Empresa Inteligente" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Casa e Empresa Inteligente</h3>
+                        <p class="text-gray-600 mb-4">Automação completa, gestão remota, economia de energia e integração de sistemas. Praticidade e eficiência.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-empresa.png" alt="Gestão Empresarial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Gestão e Estratégia</h3>
+                        <p class="text-gray-600 mb-4">Planejamento, organização de processos, consultoria e desenvolvimento de negócios. Crescimento estruturado.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-musica-clipe.png" alt="Música e Áudio Visual" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Música e Áudio Visual</h3>
+                        <p class="text-gray-600 mb-4">Criação, produção, clipes, trilhas e marketing musical. Transformamos sua arte em impacto.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-criacao-visual.png" alt="Criação e Design" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Criação e Design</h3>
+                        <p class="text-gray-600 mb-4">Identidade visual, sites, artes, materiais e presença digital. Marca forte e memorável.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 6 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-atendimento-ia.png" alt="Atendimento e Inteligência Artificial" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Atendimento e IA</h3>
+                        <p class="text-gray-600 mb-4">Chatbots, automação, atendimento 24h e soluções em inteligência artificial. Mais agilidade e inteligência.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 7 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-dados-organizacao.png" alt="Dados e Organização" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Dados e Organização</h3>
+                        <p class="text-gray-600 mb-4">Análise, estruturação, segurança e gestão de informações. Decisões baseadas em dados reais.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 8 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="imagens/dreamy-conexao-total.png" alt="Conectividade Total" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-primary">Conectividade Total</h3>
+                        <p class="text-gray-600 mb-4">Redes, internet, comunicação e integração. Você sempre conectado ao mundo e ao futuro.</p>
+                        <a href="#" class="text-primary font-medium hover:underline">Saiba mais →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Mentora -->
+    <section id="mentora" class="py-20 bg-gradient-to-r from-purple-50 to-indigo-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="imagens/dreamy-mentora-capa.png" alt="Mentora Especialista" class="w-full h-auto rounded-2xl shadow-xl">
+                </div>
+                <div>
+                    <h2 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold text-primary mb-4">Mentoria e Desenvolvimento</h2>
+                    <p class="text-gray-700 text-lg mb-6">
+                        Mais que serviços: uma parceria para o seu crescimento. Nossa mentoria é feita sob medida, com estratégias, conhecimento e direcionamento para você ou sua empresa alcançar o próximo nível.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fa fa-check-circle text-green-500 text-xl mt-1"></i>
+                            <span>Planejamento personalizado</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa fa-check-circle text-green-500 text-xl mt-1"></i>
+                            <span>Conhecimento prático e aplicado</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa fa-check-circle text-green-500 text-xl mt-1"></i>
+                            <span>Acompanhamento contínuo</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa fa-check-circle text-green-500 text-xl mt-1"></i>
+                            <span>Resultados mensuráveis</span>
+                        </li>
+                    </ul>
+                    <a href="#contato" class="bg-secondary hover:bg-secondary/90 text-white px-8 py-3 rounded-lg font-semibold shadow-lg transition-all">
+                        Quero ser Mentorado
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Licitações -->
+    <section id="licitacoes" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold text-dark mb-4">Licitações e Parcerias Públicas</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Especialistas em processos públicos, editais, documentação e estratégia para você participar e vencer.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg text-center card-hover">
+                    <img src="imagens/dreamy-concursos-publicos.png" alt="Concursos e Editais" class="w-20 h-20 mx-auto mb-4 object-contain">
+                    <h3 class="text-xl font-bold mb-2 text-primary">Concursos e Editais</h3>
+                    <p class="text-gray-600">Análise, interpretação e preparação completa para editais e processos seletivos.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg text-center card-hover">
+                    <img src="imagens/dreamy-licitacoes-empresas.png" alt="Licitações para Empresas" class="w-20 h-20 mx-auto mb-4 object-contain">
+                    <h3 class="text-xl font-bold mb-2 text-primary">Licitações para Empresas</h3>
+                    <p class="text-gray-600">Habilitação, documentação, estratégia e suporte total para sua empresa participar de licitações.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg text-center card-hover">
+                    <img src="imagens/dreamy-documentacao-completa.png" alt="Documentação e Regularização" class="w-20 h-20 mx-auto mb-4 object-contain">
+                    <h3 class="text-xl font-bold mb-2 text-primary">Documentação e Regularização</h3>
+                    <p class="text-gray-600">Organização, atualização e regularização de todos os documentos necessários.</p>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-primary/5 p-8 rounded-2xl">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <img src="imagens/dreamy-estrategia-vencedora.png" alt="Estratégia Vencedora" class="w-full h-auto rounded-xl shadow-md">
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-primary mb-4">Estratégia Vencedora</h3>
+                        <p class="text-gray-700 mb-4">
+                            Mais do que entregar papéis: nós construímos com você a estratégia, a proposta e a estrutura para que sua participação seja competitiva e segura.
+                        </p>
+                        <p class="text-gray-700 font-medium">
+                            Toda a inteligência e experiência para você crescer no mercado público.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,2.8rem)] font-bold mb-4">Fale Conosco</h2>
+                <p class="text-gray-300 max-w-xl mx-auto">Estamos prontos para entender sua necessidade e criar a solução ideal para você.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-white/10 backdrop-blur-md p-8 rounded-2xl shadow-2xl">
+                <form action="#" class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block mb-2 text-sm font-medium">Nome Completo</label>
+                        <input type="text" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-secondary text-white placeholder:text-gray-300" placeholder="Seu nome">
+                    </div>
+                    <div>
+                        <label class="block mb-2 text-sm font-medium">E-mail</label>
+                        <input type="email" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-secondary text-white placeholder:text-gray-300" placeholder="seu@email.com">
+                    </div>
+                    <div>
+                        <label class="block mb-2 text-sm font-medium">Telefone / WhatsApp</label>
+                        <input type="tel" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-secondary text-white placeholder="(00) 00000-0000">
+                    </div>
+                    <div>
+                        <label class="block mb-2 text-sm font-medium">Assunto</label>
+                        <select class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-secondary text-white">
+                            <option value="" class="text-dark">Escolha um serviço</option>
+                            <option value="seguranca" class="text-dark">Segurança e Automação</option>
+                            <option value="criacao" class="text-dark">Criação e Design</option>
+                            <option value="licitacoes" class="text-dark">Licitações e Editais</option>
+                            <option value="mentoria" class="text-dark">Mentoria e Estratégia</option>
+                            <option value="outro" class="text-dark">Outro assunto</option>
+                        </select>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block mb-2 text-sm font-medium">Mensagem</label>
+                        <textarea rows="5" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 focus:outline-none focus:ring-2 focus:ring-secondary text-white placeholder:text-gray-300" placeholder="Escreva aqui o que você precisa..."></textarea>
+                    </div>
+                    <div class="md:col-span-2 text-center">
+                        <button type="submit" class="bg-secondary hover:bg-secondary/90 text-white px-10 py-4 rounded-lg font-bold text-lg shadow-lg transition-all">
+                            Enviar Mensagem
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="mt-16 grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <i class="fa fa-whatsapp text-4xl text-secondary mb-3"></i>
+                    <p class="text-lg font-medium">WhatsApp</p>
+                    <p class="text-gray-300">(XX) 9XXXX-XXXX</p>
+                </div>
+                <div>
+                    <i class="fa fa-envelope text-4xl text-secondary mb-3"></i>
+                    <p class="text-lg font-medium">E-mail</p>
+                    <p class="text-gray-300">contato@dreamy.com.br</p>
+                </div>
+                <div>
+                    <i class="fa fa-map-marker text-4xl text-secondary mb-3"></i>
+                    <p class="text-lg font-medium">Localização</p>
+                    <p class="text-gray-300">Rio de Janeiro - RJ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-dark/90 text-
